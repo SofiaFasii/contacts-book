@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/contacts-book/static/css/main.d683db9d.css",
+    "main.js": "/contacts-book/static/js/main.2f309c40.js",
+    "static/js/453.cbd41b65.chunk.js": "/contacts-book/static/js/453.cbd41b65.chunk.js",
+    "index.html": "/contacts-book/index.html",
+    "main.d683db9d.css.map": "/contacts-book/static/css/main.d683db9d.css.map",
+    "main.2f309c40.js.map": "/contacts-book/static/js/main.2f309c40.js.map",
+    "453.cbd41b65.chunk.js.map": "/contacts-book/static/js/453.cbd41b65.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d683db9d.css",
+    "static/js/main.2f309c40.js"
+  ]
+}
